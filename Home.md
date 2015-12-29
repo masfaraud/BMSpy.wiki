@@ -9,4 +9,5 @@ See in example folder for usage.
 
 ## Requirements
 * Numpy
+* Networkx
 * Matplotlib (imported when asked for plots)
