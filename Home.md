@@ -3,7 +3,7 @@
 
 Simulates block-models dynamics.
 
-There is no graphical interface for now, just a python package with model and blocks definition. The model can draw itself for visualisation (ugly for the moment)
+There is no graphical interface for now, just a python package with model and blocks definition. The model can draw itself for visualisation.
 
 See in example folder for usage.
 
