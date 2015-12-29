@@ -11,3 +11,6 @@ See in example folder for usage.
 * Numpy
 * Networkx
 * Matplotlib (imported when asked for plots)
+
+## Links
+https://pypi.python.org/pypi/bms
