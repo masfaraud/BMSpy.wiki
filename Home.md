@@ -3,9 +3,9 @@
 
 Simulates block-models dynamics.
 
-There is no graphical interface for now, just a python package with model and blocks definition.
+There is no graphical interface for now, just a python package with model and blocks definition. The model can draw itself for visualisation (ugly for the moment)
 
-It works for block model with no loops, and it is under development and debugging for these case.
+See in example folder for usage.
 
 ## Requirements
 * Numpy
