@@ -10,7 +10,7 @@ See in example folder for usage.
 ## Requirements
 * Numpy
 * Networkx
-* Matplotlib (imported when asked for plots)
+* Matplotlib
 
 ## Links
 https://pypi.python.org/pypi/bms
