@@ -17,5 +17,18 @@ See in example folder for practical usage.
 * Networkx
 * Matplotlib
 
+## Installation
+The easy way:
+`pip install bms`
+or, if you are running python3:
+`pip3 install bms`
+
+Alternatively, you can download the source at: https://pypi.python.org/pypi/bms/
+After extracting, execute:
+`python setup.py install`
+If you are running python3:
+`python3 setup.py install`
+
+
 ## Links
 https://pypi.python.org/pypi/bms
