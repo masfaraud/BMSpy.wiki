@@ -8,7 +8,7 @@
 
 ### Sum
 
-### Substraction
+### Subtraction
 
 ### Product
 
