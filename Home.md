@@ -29,6 +29,11 @@ After extracting, execute:
 If you are running python3:
 `python3 setup.py install`
 
+## Usage
+[[Available Blocks|Blocks]]
+
+[[Available Inputs|Inputs]]
+
 
 ## Links
 https://pypi.python.org/pypi/bms
