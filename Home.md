@@ -30,10 +30,18 @@ If you are running python3:
 `python3 setup.py install`
 
 ## Usage
+### Documentation
 [[Available Blocks|Blocks]]
 
 [[Available Inputs|Inputs]]
 
+### Examples
+see [project examples folder ](https://github.com/masfaraud/BMSpy/tree/master/bms/examples)
+
+## Development
+[[Roadmap|Roadmap]]
+
+[[Release Notes|Release Notes]]
 
 ## Links
 https://pypi.python.org/pypi/bms
