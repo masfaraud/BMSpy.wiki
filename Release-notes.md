@@ -1,6 +1,9 @@
 # Release notes
 see also  [releases on git repo](https://github.com/masfaraud/BMSpy/releases)
 
+## Version 0.04
+* Reorganisation into subpackages of blocks and inputs
+
 ## Version 0.03
 * Bug correction for float time step
 * Redefinition of number of steps
