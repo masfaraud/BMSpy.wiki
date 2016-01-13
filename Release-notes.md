@@ -1,0 +1,14 @@
+# Release notes
+see also  [releases on git repo](https://github.com/masfaraud/BMSpy/releases)
+
+## Version 0.03
+* Bug correction for float time step
+* Redefinition of number of steps
+
+## Version 0.02
+* New blocks such as saturation or coulomb
+* Bug fixes
+
+## Version 0.01
+Initial release
+
