@@ -31,6 +31,8 @@ If you are running python3:
 
 ## Usage
 ### Documentation
+[[Defining a model|Defining-and-simulating-a-model]]
+
 [[Available Blocks|Blocks]]
 
 [[Available Inputs|Inputs]]
