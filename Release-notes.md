@@ -1,6 +1,9 @@
 # Release notes
 see also  [releases on git repo](https://github.com/masfaraud/BMSpy/releases)
 
+## Version 0.05 (not released yet)
+* Model Saving/Loading from file
+
 ## Version 0.04
 * Reorganisation into subpackages of blocks and inputs
 
