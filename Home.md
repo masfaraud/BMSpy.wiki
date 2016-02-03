@@ -30,7 +30,7 @@ If you are running python3:
 `python3 setup.py install`
 
 ## Usage
-### Documentation
+### Tutorials
 [[Defining and simulating a model|Defining-and-simulating-a-model]]
 
 [[Available Blocks|Blocks]]
