@@ -8,5 +8,5 @@ BMS is designed as a lightweight, easy to automatize, open-source equivalent to 
 
 Documentation (including tutorials) has been moved on pythonhosted: http://pythonhosted.org/bms/
 
-![Electric motor example](http://masfaraud.fr/img/ex_motor1.png)
+![Electric motor example](http://pythonhosted.org/bms/_images/electric_motor_1.png)
 
